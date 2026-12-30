@@ -1,11 +1,11 @@
 # Samsung TV Plus for TiviMate
 
-Generated on: 2026-12-28 09:37:17 UTC
+Generated on: 2026-12-30 22:04:43 UTC
 
 ## Files
 
 - `samsung_tvplus.m3u` - M3U playlist file for TiviMate
-- `samsung_tvplus.xml` - EPG (Electronic Program Guide) XML file
+- `samsung_tvplus.xml.gz` - EPG (Electronic Program Guide) file, gzipped XML
 
 ## TiviMate Setup
 
@@ -16,7 +16,7 @@ Generated on: 2026-12-28 09:37:17 UTC
    ```
 3. For EPG, go to Settings → EPG and add:
    ```
-   https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/output/samsung_tvplus.xml
+   https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/output/samsung_tvplus.xml.gz
    ```
 
 ## Configuration
